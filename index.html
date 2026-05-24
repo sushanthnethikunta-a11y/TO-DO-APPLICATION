@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>To Do Application</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+    <h1>To Do Application</h1>
+
+    <input type="text" id="taskInput" placeholder="Enter your task">
+    <select id="priority">
+        <option value="High">High</option>
+        <option value="Medium">Medium</option>
+        <option value="Low">Low</option>
+    </select>
+    <input type="date" id="duedate">
+    <input type="time" id="duetime">
+    <button class="add-btn" onclick="addTask()">Add</button>
+
+    <div class="task-counter">
+        <p>Total Tasks:<span id="totalTasks">0</span></p>
+        <p>Completed:<span id="CompletedTasks">0</span></p>
+        <p>Pending:<span id="pendingTasks">0</span></p>
+    </div>
+
+    <div id="aiSuggestion">🤖 Add a task to get AI suggestions!</div>
+
+    <input type="text" id="searchInput" placeholder="search task" onkeyup="searchTask()">
+
+    <ul id="taskList"></ul>
+</div>
+<script type="module">
+
+import { initializeApp } from "https://www.gstatic.com/firebasejs/12.1.0/firebase-app.js";
+
+import {
+getFirestore,
+collection,
+addDoc,
+getDocs
+} from "https://www.gstatic.com/firebasejs/12.1.0/firebase-firestore.js";
+
+const firebaseConfig = {
+  apiKey: "AIzaSyCGM5x_Ei3dJztG-WmOFslEQ73BXhQnHto",
+  authDomain: "to-do-application-49e6a.firebaseapp.com",
+  projectId: "to-do-application-49e6a",
+  storageBucket: "to-do-application-49e6a.firebasestorage.app",
+  messagingSenderId: "712756466679",
+  appId: "1:712756466679:web:4de2421df521c7198514f2",
+  measurementId: "G-76C2L22HMG"
+};
+
+const app = initializeApp(firebaseConfig);
+const db = getFirestore(app);
+
+window.db = db;
+window.collection = collection;
+window.addDoc = addDoc;
+window.getDocs = getDocs;
+
+</script>
+<script src="script.js"></script>
+</body>
+</html>

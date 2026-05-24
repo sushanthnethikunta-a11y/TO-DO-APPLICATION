@@ -1,0 +1,152 @@
+body{
+    font-family: Arial, sans-serif;
+    background: #f4f6f9;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.container{
+    width: 500px;
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+}
+
+h1{
+    text-align: center;
+    margin-bottom: 25px;
+    color: #222;
+    font-size: 45px;
+}
+
+input,
+select{
+    width: 100%;
+    padding: 14px;
+    margin-top: 12px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    font-size: 16px;
+    box-sizing: border-box;
+}
+
+.add-btn{
+    width: 100%;
+    padding: 14px;
+    margin-top: 18px;
+    border: none;
+    border-radius: 10px;
+    background: #007bff;
+    color: white;
+    font-size: 18px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.add-btn:hover{
+    background: #0056b3;
+}
+
+ul{
+    padding: 0;
+}
+
+li{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: white;
+    padding: 15px;
+    margin-top: 15px;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    list-style: none;
+    font-size: 16px;
+    gap: 10px;
+}
+
+li.completed span{
+    text-decoration: line-through;
+    opacity: 0.6;
+}
+
+.high{
+    color: red;
+    font-weight: bold;
+}
+
+.medium{
+    color: orange;
+    font-weight: bold;
+}
+
+.low{
+    color: green;
+    font-weight: bold;
+}
+
+.edit-btn,
+.delete-btn{
+    width: 32px;
+    height: 32px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    background: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+    margin-left: 10px;
+}
+
+.edit-btn:hover{
+    background: #f5f5f5;
+    transform: scale(1.05);
+}
+
+.delete-btn:hover{
+    background: #ffe5e5;
+    transform: scale(1.05);
+}
+
+.task-counter{
+    margin-top: 20px;
+    background: #f8f9fa;
+    padding: 15px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.08);
+}
+
+.task-counter p{
+    margin: 0;
+    font-weight: bold;
+    color: #333;
+}
+
+#searchInput{
+    margin-top: 20px;
+}
+
+mark{
+    background: #007bff;
+    color: blanchedalmond;
+    padding: 2px;
+    border-radius: 4px;
+}
+
+#aiSuggestion{
+    margin-top: 15px;
+    padding: 15px;
+    background: #cfe8ff;
+    color: black;
+    font-size: 18px;
+    font-weight: bold;
+    border-radius: 10px;
+    text-align: center;
+    min-height: 50px;
+    border-left: 5px solid #007bff;
+}
